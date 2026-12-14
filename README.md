@@ -1,4 +1,4 @@
-### Hi, I'm Nero ✦
+### Hi, I'm Nero 
 
 🎵 Right now I'm building **[Musicinterface](https://github.com/Nero404040/musicinterface)**, a lock screen music player for Android.
 
